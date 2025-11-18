@@ -1,0 +1,14 @@
+[project]
+name = "mcp-aerodromos"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "geobr>=0.2.2",
+    "geojson>=3.2.0",
+    "geopandas>=1.0.1",
+    "owslib>=0.33.0",
+    "pip>=25.1.1",
+    "pyproj>=3.7.1",
+]
